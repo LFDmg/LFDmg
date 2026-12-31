@@ -1,0 +1,17 @@
+damage:physical
+stat:strength
+stat:attackSpeed
+accessory:tuning
+accessory:enrichment
+item:TERMINATOR
+enchant:overload
+item:HYPERION
+item:JUJU_SHORTBOW
+enchant:ultimate_fatal_tempo
+enchant:ultimate_reiterate
+enchant:ultimate_swarm
+enchant:ultimate_chimera
+enchant:ultimate_soul_eater
+enchant:ultimate_inferno
+enchant:ultimate_wise
+boss:sven

@@ -1,0 +1,18 @@
+id	effect	condition	order	interaction	stack	max	exception	source	status
+damage:physical	(5+W)(1+S/100)(1+CD/100)(1+A/100)	일반 물리 치명타	무기→힘→치명→가산군	일반타 CD항 제외	A군 합산	?	공식도 간략식으로 명시, 반올림 미상	https://hypixel.net/threads/4265947/	인게임 검증 필요
+stat:strength	기존 W에 S/5 가산 삭제	0.11.5 이후	무기 단계 제외	물리식	없음	?	특수 무기 별도	https://hypixel.net/threads/4280793/	공식 확인 완료
+stat:attackSpeed	동일 대상 0%=0.5s, 100%=0.25s	일반 근접	피격 대기	활과 구분	?	100%	중간 틱 경계 현행 미확인	https://hypixel.net/threads/3064970/	인게임 검증 필요
+accessory:tuning	10 MP당 1점	0.13 도입	분배 전	추가 공급원 별도	합	?	현행 총점 UI 우선	https://hypixel.net/threads/4914038/	인게임 검증 필요
+accessory:enrichment	+1 tuning point	0.27.3	분배 전	구 스탯 제거	개당	?	이미 총점에 포함하면 재가산 금지	https://hypixel.net/threads/6173212/	공식 확인 완료
+item:TERMINATOR	CC/4, 화살 3개	장착, Enderman 7	총 CC 후 가설	Overload 판정 순서 검증 필요	한 번	3	Salvation 및 무적시간 별도	NEU	인게임 검증 필요
+enchant:overload	CC/CD +L, 메가 피해 +10L%	활, CC>100	치명타 이후 가설	Terminator	스탯 입력에 이미 포함	5	초과 CC와 확률 관계 미검증	NEU	인게임 검증 필요
+item:HYPERION	카타 레벨당 W+1, INT+2	Wither에 +50%	?	스크롤	?	?	Wither Impact 별도	NEU	인게임 검증 필요
+item:JUJU_SHORTBOW	한 발로 최대 세 대상	적중	?	엔더맨 가능	?	3 대상	한 대상에 3발 아님	NEU	인게임 검증 필요
+enchant:ultimate_fatal_tempo	V 타격당 ferocity +50%	공격	타격 후	ferocity	최종 공격 후 3초	200%	기준 스탯 미확인	NEU	인게임 검증 필요
+enchant:ultimate_reiterate	Duplex V 추가 화살 20%	활	첫 화살 기준	화염 60s x1.5	?	?	Terminator 별도	NEU	인게임 검증 필요
+enchant:ultimate_swarm	V 주변 적당 +10%	10블록	?	?	적 수	10마리	가산군 미확인	NEU	인게임 검증 필요
+enchant:ultimate_chimera	V 펫 스탯 100% 복사	활성 펫	?	펫 아이템	?	?	전환 미확인	NEU	인게임 검증 필요
+enchant:ultimate_soul_eater	V 이전 처치 몬스터 피해 x10	다음 치명타	끝	?	1회	던전 밖 1M	던전 별도	NEU	인게임 검증 필요
+enchant:ultimate_inferno	V 직전 타격 225%	10타마다	타격 후	구속	?	?	틱 분배 미확인	NEU	인게임 검증 필요
+enchant:ultimate_wise	V 마나 비용 -50%	해당 아이템	소모 전	기타 할인	?	?	반올림 미확인	NEU	인게임 검증 필요
+boss:sven	T2 HP 500000, 50%에서 Alpha Chief Pups 2	0.28 T2	체력 임계	소환	?	?	구 공략 혼용 금지	https://hypixel.net/threads/6179435/	공식 확인 완료

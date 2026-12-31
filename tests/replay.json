@@ -1,0 +1,8 @@
+{
+  "environment":"Synthetic test only", "ticks":20, "burst":5, "ticksPerSecond":20,
+  "hp":100, "mana":10, "maximum":20,
+  "events":[
+    {"tick":0,"phase":"HITS","source":"DIRECT","damage":80,"manaCost":0,"manaGain":0,"cooldown":0,"lockout":0,"cap":80},
+    {"tick":2,"phase":"HP","source":"ABILITY","damage":140,"manaCost":10,"manaGain":0,"cooldown":3,"lockout":1,"cap":100}
+  ]
+}

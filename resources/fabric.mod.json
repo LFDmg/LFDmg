@@ -1,0 +1,7 @@
+{
+  "schemaVersion":1,"id":"lfdmg","version":"0.1.0-alpha.4","name":"LFDmg",
+  "icon":"assets/lfdmg/icon.png",
+  "description":"Looking For Damage • Local conditional combat estimates. Not affiliated with Hypixel.",
+  "environment":"client","entrypoints":{"client":["lfdmg.client26.LFDmg"]},
+  "depends":{"minecraft":"=26.3","fabricloader":">=0.20.1","fabric-api":"*","java":">=25"}
+}

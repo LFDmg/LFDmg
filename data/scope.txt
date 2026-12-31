@@ -1,0 +1,12 @@
+stat weaponDamage strength critChance critDamage attackSpeed ferocity intelligence abilityDamage additive multiplicative swingRange manaRegen maxMana health maxHealth defense trueDefense speed rounding tickRate caps
+weapon sword longsword bow shortbow wand fishing slayer dungeon kuudra swap projectiles hitLimit salvation soulflow impact scrolls cooldown requirements
+gear fullSet tiered piece equipment reforge enchantment stars masterStars dungeonization gemstone potato fuming artOfWar recombobulator rarity stacking
+accessory magicalPower accessoryPower powerScaling tuning enrichment uniqueEffects upgrades duplicates
+pet level rarity perks item synergy area switching
+progress combat catacombs class bestiary slayer skyblockLevel attribute shard essenceShop collections museum skillTree hunting
+buff godPotion potion dungeonPotion orb deployable flare mayor minister beacon cake party weapon armor defenseShred vulnerability stacks expiry health mana
+environment overworld region enemyType mitigation dungeon normal master classDuplicate scaling blessings passive classAbility kuudraTier kuudraPhase kuudraPerk kuudraHits slayerTier immunity hitPhase dragon protector crimsonIsle mythological
+boss revenant tarantula sven voidgloom inferno riftstalker bonzo scarf professor thorn livid sadan necron maxor storm goldor witherKing
+damage physical noncrit crit mega expected shot attackRate extraHits ability burst sustained effective ttk manaSustain invulnerability cap hitRate uptime rounding
+optimization tuning power enrichment weaponReforge armorReforge equipmentReforge gemstone enchant ultimate pet petItem attribute free current budget maximum custom
+profile cache rateLimit selected private inventory pet armor equipment held stats blessings class area buffs
