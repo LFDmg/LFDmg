@@ -56,3 +56,7 @@ secrets/
 *.iml
 .DS_Store
 Thumbs.db
+
+# Internal working docs, kept in a separate repository
+/AGENTS.md
+/CLAUDE.md

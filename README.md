@@ -24,12 +24,9 @@ The build verifies dependency checksums, compiles the mod and runs the regressio
 
 Item selection reads the local inventory. A separately hosted backend is prepared for explicit, authenticated self-profile lookups with a four-hour cache. The client does not expose a lookup UI yet. Keep real keys in backend environment variables or a Secret Manager. Develop and test with official documentation and fictional data. Keep live responses, cached responses and credentials outside AI tools, MCP, version control and release artifacts. [.env.example](.env.example) · [Hypixel API policy](https://developer.hypixel.net/policies)
 
-## Project documentation
+## Contributing and data
 
 - Contribution and review workflow. [CONTRIBUTING.md](CONTRIBUTING.md)
-- Architecture and backend deployment boundaries. [ARCHITECTURE.md](ARCHITECTURE.md)
-- Current priorities and handoff. [TODO.md](TODO.md) · [HANDOFF.md](HANDOFF.md)
-- Mechanics research and coverage. [DESIGN.md](DESIGN.md) · [Coverage matrix](data/coverage.csv)
-- Security and change history. [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md)
+- Mechanics research status. [Coverage matrix](data/coverage.csv)
 
 The repository owner will choose the LFDmg project license. Existing third-party notices apply to their respective material. [NEU notice](data/NEU-LICENSE)
